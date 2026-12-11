@@ -1,0 +1,18 @@
+{
+  "story_id": "public_09",
+  "child": {
+    "first_name": "مهسا",
+    "age": 8,
+    "interests": ["گل‌ها", "گیاهان", "جادو"],
+    "favorite_character": "باغبان مهربان",
+    "reading_level": "متوسط"
+  },
+  "story_request": {
+    "theme": "مراقبت و مسئولیت‌پذیری",
+    "moral": "گیاهان و طبیعت با مراقبت و صبر رشد می‌کنند",
+    "setting": "باغی جادویی",
+    "target_word_count": 450,
+    "must_include": ["گیاهی که با مراقبت رشد می‌کند"],
+    "avoid": ["پیام‌های غیرواقعی درباره طبیعت", "خشونت"]
+  }
+}
