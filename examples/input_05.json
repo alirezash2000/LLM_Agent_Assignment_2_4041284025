@@ -1,0 +1,18 @@
+{
+  "story_id": "public_05",
+  "child": {
+    "first_name": "کیان",
+    "age": 8,
+    "interests": ["فوتبال", "ورزش گروهی"],
+    "favorite_character": "کاپیتان منصف",
+    "reading_level": "متوسط"
+  },
+  "story_request": {
+    "theme": "همکاری، پذیرش تفاوت‌ها و باخت منصفانه",
+    "moral": "همکاری و احترام در بازی از بردن مهم‌تر است",
+    "setting": "مسابقه فوتبال مدرسه",
+    "target_word_count": 450,
+    "must_include": ["تیمی با توانایی‌های متفاوت"],
+    "avoid": ["تحقیر بازنده", "خشونت"]
+  }
+}
